@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcENRRHBZYjJVQVFZOVEzS1dqbDFka1pKenVodDB5bU5JN1JuUGRaNmhWa3ZsaC1xVmxnNVoxeU9mZnNEYjRTVGIxMktzRm5WTmdNNWlkcHhPWTNQLVQ4SU9ISzRFX3hPM091eW9LZFFtaGN2WWU2Z1pZSUtvMjJRUUtZanRkdkc2THhGVnFiNEVBdThwVXZvN1R1dGFRR3p0SkE0c3dnRVhPeTdla0ZtTU9vYllrZ2s?oc=5",
-    "title": "Nvidia discusses credit guarantees for Nscale’s deal with Anthropic — Channel NewsAsia - UA.NEWS",
-    "published": "2026-10-30T01:42:49+00:00",
-    "sent_at": "2026-10-30T02:39:24.400556+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb2tnWEM2QWZjMHNGcnZmR2trcUVNZkZMWG0zWVJsZ1Z2eTN5UUtTS1RvTGprdGtFQVRfbnljemFkYjIzNkZKa2NYQ0JUbHVWcnRxWHVCQ2lYZHd4QXFDdUpRWm55UjhGUjQta1d2YjAzcVBGWDlvRWNrMmdSNHBjck1NVjU4MTc3QmV2cGswSUNJTHFjOW8w?oc=5",
-    "title": "Anthropic quadruples Claude API request cap to 128 MB from 32 MB - Startup Fortune",
-    "published": "2026-10-30T01:37:32+00:00",
-    "sent_at": "2026-10-30T02:39:24.400556+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMU1jWVh2WlBDM2RfSGpSN3VoMmFDdnBRV19lR3FPR2U2VHNrdDlReXRja0J2ZU5Ic040elZqcVcxbVZrYzM0YlVDS3N1a1UzSmFPR2lPZWppY081eGpaeGdGT0EyX1NLMHhSRmZkSGZSTnh2c08waW02UlM1OGdkOXJmRnNqVTg5UFpEaFpCVG1yN1VDUWIzWU8tQmM3amRRUHV3NjJJbm9uX2tZV09iUnkyZld1aUppTnRkWlo0T0pBWUYxYXBkODVzdTRmNkU?oc=5",
-    "title": "Anthropic accounts for over a third of SpaceX revenue in Q3, Bloomberg reports - Investing.com",
-    "published": "2026-10-30T01:21:45+00:00",
-    "sent_at": "2026-10-30T02:39:24.400556+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUGw5WWNfREFDUjU3eXRYbmtSYUh1TzlCUlg4WkNLZEZzcjVPeUxFbjR2ZTBtTVRUV01TTlRMcmxpSkRMZ3FSam1ZaklrOXNIa2xQa3dHOVFzdVcxZXM5dWhhUTRxMGcwRlhHYldIOUtvb2pHamsxYlhscEd5UFdJWGdwRWt0dXZxdnBiZElDYnZZa21tNW9YNlFKU2YtdUdwWFVBVTJjRFloVzRmVnVLNEVJNl9hN2I0d2c1aHRNQWt2X0kxMm1uSmV4WEJKemZlWXgyN2NKNUl1TC1ER3ZKclhfLUNMZ2Z3Ull0c0VmN1NyZGs0UmNwRw?oc=5",
-    "title": "Nvidia in talks to give credit support for Nscale's deal with Anthropic, The Information reports - TradingView",
-    "published": "2026-10-30T01:16:00+00:00",
-    "sent_at": "2026-10-30T02:39:24.400556+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNa2Z3VjdTZ0RCOVBWZTJRRkduZU16TUYtaVdfR0lJS2hMbXFnZzdSMHBoZW5sV25CVndXUEtXeTVPMDVDTWhhTTZIajZhUEZOMzJOTWE3WWNlVDI1YlZzYV9BNVFZaU9QbjRUQi1JYXB3ak9QR2Q0dkNBZ0pZTmUyWmVUMnBmd3NYNHJKbi1sT2JYX3l4dG5LTzh0ZWxjc2dyaGUzazhwNXFQbzZuMEFtNFhsUEdBSExsaTdpR1dlVzhWZk1oYV9UbWlXdjBGa0RzTzhrVVdEbnBrMVY5TTZjUVQzckQ0ZnN5Ul94dkNXX3JPd3BQb0c0Q3FWYVZKLTEt?oc=5",
-    "title": "Anthropic sued over Elvis catalog — and the 274-song copyright battle shows the AI industry's 'fair use' excuses are getting old - TechRadar",
-    "published": "2026-10-30T01:00:00+00:00",
-    "sent_at": "2026-10-30T02:39:24.400556+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTU1QMktQeEhFWklOeXpIQVhHVWxCbGY3WEpSLUJpR2s3RG0zTFIzckVCa0JncDdhdHRRaUxiLWh4Qkk3V25fczRwODliV3FpNkt5QU1TVzFjak10aW96Z2ZZMFlQWmw0SzlQdGNNejB1SGFyU0FzUjdEbHA0bHNHX3NON2h5VE5rRVpOTVJ0QmFwTmZHYWN5N0d2eXZUNGc5dGh2SVQweUhVWjhS?oc=5",
     "title": "Google, Anthropic and others to support new AI crawling opt-out standard - SiliconANGLE",
     "published": "2026-10-31T02:00:00+00:00",
@@ -964,5 +934,35 @@
     "title": "US Stock Market Trends (November 28): Nasdaq up 2.31%, Anthropic gains nearly 11%, Dow records largest weekly gain in f… - 深潮TechFlow",
     "published": "2026-11-28T03:39:39+00:00",
     "sent_at": "2026-11-28T04:45:26.529825+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vY1Q0a0RjNXdRNEI5dXhlTG1hNnVEXzEyTlZKUUNmQk1wV2ZMeFVjS2w3UnpoWFh1aHkwZ0tQMEUyX09MX0llN2hJMDJDbGtjczJr?oc=5",
+    "title": "Anthropic Poised to Become the World’s Most Profitable Company: 25-Year-Old AI Stock Guru’s 167-Page Top-Secret Letter Goes Viral - eu.36kr.com",
+    "published": "2026-11-29T03:20:45+00:00",
+    "sent_at": "2026-11-29T03:46:33.176635+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3pXMGtHNVV5WVFvZHFSNWx0QWVBYmlCRjdMZF9NRktsbmNKQW52cC1ieDhIaHJIMHFfbVY2VTIycW9Jc0NYa1pHLXFaRlZ5NUp3YXRJMjllRi1WZlp5OWJTaU9EYnVoX0Z0NDhqcHk0WTZ0OXZuOVNhQV9ZV011aEFENUxUeVBVMkczNXNEODF6SWdERXZIMnZmNFlyZW1RdVJJS1FQcjduMzJNYmtqTUc2d2E3cVc5MkpqWmJBc1pDZw?oc=5",
+    "title": "Jensen Huang Puts Dario Amodei in a Tough Spot - Bloomberg.com",
+    "published": "2026-11-29T02:48:56+00:00",
+    "sent_at": "2026-11-29T03:46:33.176635+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTYyMUJCRF9uMjR4RnJ0bUZ1LWJuVnVqenRCbTM0VWJtUDRwSG9tRVc3ZG9NeVFXNWx2cW5OTzNuUW85RGdyMk1GdkwxSk9oTm9ybnlMT3RnVFpObE5yaDZkNW9IS1E1Vk84YWRrTWxwU1czeEVoRWxfbHhoRDNSZjJZaklQWGd2dDc1SWtBLWNxdmZXaGRpRm1rd3Vwck1nMFZRZGFGLVNCOEd3R3B1Ykln?oc=5",
+    "title": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May - Nacionale",
+    "published": "2026-11-29T02:27:39+00:00",
+    "sent_at": "2026-11-29T03:46:33.176635+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HRm04QlIzejJZRnk0ck5TaEpqTlU2MkFVOVlXbHRQRi1BalpuR2FzOHZwTGdURlRHZXNlNkktOHljSjN4RFlUTg?oc=5",
+    "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+    "published": "2026-11-29T00:26:54+00:00",
+    "sent_at": "2026-11-29T03:46:33.176635+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5",
+    "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom - KuCoin",
+    "published": "2026-11-29T00:25:31+00:00",
+    "sent_at": "2026-11-29T03:46:33.176635+00:00"
   }
 ]

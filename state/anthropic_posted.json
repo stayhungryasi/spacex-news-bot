@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-    "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-    "published": "2026-10-30T21:09:54+00:00",
-    "sent_at": "2026-10-31T12:13:11.275558+00:00"
-  },
-  {
-    "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
-    "title": "Anthropic just launched tools to show companies what their AI spending is buying",
-    "published": "2026-10-28T19:19:58+00:00",
-    "sent_at": "2026-11-01T02:17:13.212310+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbGRJdXBHSkFzU0ZaeEJxZ3BZd29mU2pQR2xzUldOVXhOODZJUWJNN1Awd0VnMjU0UnE4eEs5d29jSzY3SmI5Rmo4aW9HUm92LXpzd2loUENNMUZuMnJiRTc4TzN3YXdSNEI5Y2tPWGJTR1FnT3c?oc=5",
-    "title": "Betting on 'Up to 10x' Before Anthropic's IPO…Hyperliquid Launches Derivatives Trading - BigGo Finance",
-    "published": "2026-11-01T01:55:00+00:00",
-    "sent_at": "2026-11-01T02:17:13.212310+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmY0I0ZWZzbHdXTmxia2EyWk5KVFdJYjBtdXBILVpQdVZPT0VFZGtLRG1lZTRiMGkzUVJRWVZXano0LVNjM21lZzVUb0M4c3hhU3NoU3ZnME5wTzN4VDZpZTBlQk9HNE03cjUyMWxqR1lQbElYazhrVEp2UGdzUQ?oc=5",
-    "title": "Anthropic IPO [2026]: $80.7B Loss Meets Shaky Partners - shattered.io",
-    "published": "2026-11-01T01:45:33+00:00",
-    "sent_at": "2026-11-01T02:17:13.212310+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGZtcS1LWXVnN3pveFp6bmlZU0pmTlZGR1NqVzd1Q1Y4M1dyNVloRGRrTUVGMFA5b3VRcDRkcWUxOF8tMlJIOGVtT2Z5OE9rcVZvYnUwcWpoZU10aWhIWDFEbzNGS3YtalFvRHc3ZTlQckxZb2tqdkhWc0pCeld3aVZzdFQ2NEh1ejJDN0swQm4well5RE5FLUVaTQ?oc=5",
-    "title": "Anthropic warns investors of blowback risks from runaway AI - 1News",
-    "published": "2026-11-01T01:09:32+00:00",
-    "sent_at": "2026-11-01T02:17:13.212310+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkpBamk3Ni1QRk0xSkZoNWhuMElEeWhNYXVyamhOMEhuc0RBeEZKQkpkODQwZmo5ZE93ODNFZ3ZSY1ZZbjFuUjdVMm94Q3R6aE9zblQ5eU84LXViVEtOYjlsNmtFRkd3dkhEZ3lIQVM1OXdkTzVSYm5KLVg2NnNIeV9rdmZxZl9QQ2lveFEzV1JfVGlmdldhZ2ZCbXVmZmtuVF9seXZuNFlzVXZCRF9OeEJkVWJ3MFE2a0dnYmtpZ1FJekhnNnMxUkpCU21KQmZDOUhsUU9WSUhLa2ExZjR3TTJCOUlnVjZYanp2UVJXVkI?oc=5",
-    "title": "Anthropic's Frenemies Meta and Google Are Showing Cracks In the AI Trade. What That Tells Us About the Anthropic IPO. - Barchart.com",
-    "published": "2026-11-01T01:00:03+00:00",
-    "sent_at": "2026-11-01T02:17:13.212310+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aM0VCcEtCcW8wb2VSYU8zM2ducWdqTGtXbTVSQlVFenFITHdISHUzVllRRXdSNGtBcHVWcjYyd1VJTk9BcWRjeVdCYVFkVkJtWlE4cEp4eHMwUE4zakZGUlE4QnVHbUpnbVRUSTNYU0QzQkxiamRkdlB2OWsxVlU?oc=5",
     "title": "Anthropic sued for allegedly training Claude on Elvis Presley's music - Mashable",
     "published": "2026-11-01T22:26:19+00:00",
@@ -964,5 +928,17 @@
     "title": "Nvidia's Backing Not Enough? CoreWeave, Nebius May Get Booted From Nasdaq 100 as Anthropic Muscles In - BigGo Finance",
     "published": "2026-11-30T02:06:00+00:00",
     "sent_at": "2026-11-30T04:17:33.504752+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5",
+    "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards - WSJ",
+    "published": "2026-12-01T00:14:00+00:00",
+    "sent_at": "2026-12-01T06:42:56.649140+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "published": "2026-11-30T15:59:45+00:00",
+    "sent_at": "2026-12-01T06:42:56.649140+00:00"
   }
 ]

@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://www.ft.com/content/a262badc-684c-44ea-b527-c24eb7e904a2",
-    "title": "School IB economics: SpaceX and Tesla boards explore potential merger - Financial Times",
-    "published": "2026-11-01T23:58:21+00:00",
-    "sent_at": "2026-11-02T01:59:47.737367+00:00"
-  },
-  {
-    "url": "https://www.thecooldown.com/green-business/grimes-county-spacex-tax-break-records/",
-    "title": "County withheld SpaceX tax break records despite state ruling, residents' lawsuit says - The Cool Down",
-    "published": "2026-11-01T23:15:00+00:00",
-    "sent_at": "2026-11-02T01:59:47.737367+00:00"
-  },
-  {
-    "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/8582180/starlink-s-subscriber-growth-is-explosive-could-spacex-unlock-a-second-growth-engine/",
-    "title": "Starlink's Subscriber Growth Is Explosive. Could SpaceX Unlock a Second Growth Engine? - The Globe and Mail",
-    "published": "2026-11-01T21:22:45+00:00",
-    "sent_at": "2026-11-02T01:59:47.737367+00:00"
-  },
-  {
-    "url": "https://www.theglobeandmail.com/investing/markets/markets-news/motley/8583406/here-s-my-top-reason-to-buy-spacex-stock-right-now/",
-    "title": "Here's My Top Reason to Buy SpaceX Stock Right Now - The Globe and Mail",
-    "published": "2026-11-02T01:47:08+00:00",
-    "sent_at": "2026-11-02T01:59:47.737367+00:00"
-  },
-  {
-    "url": "https://spaceflightnow.com/2026/10/28/united-launch-alliance-announces-mid-november-return-to-flight-for-vulcan-rocket/",
-    "title": "United Launch Alliance announces mid-November return to flight for Vulcan rocket",
-    "published": "2026-10-28T22:46:41+00:00",
-    "sent_at": "2026-11-02T01:59:47.737367+00:00"
-  },
-  {
     "url": "https://www.gsmarena.com/elon_musks_spacex_may_buy_boost_mobile_to_make_starlink_into_a_fullfledged_carrier-news-75317.php",
     "title": "Elon Musk's SpaceX may buy Boost Mobile to make Starlink into a full-fledged carrier - GSMArena.com news - GSMArena.com",
     "published": "2026-11-03T03:15:02+00:00",
@@ -970,5 +940,35 @@
     "title": "Elon Musk Says SpaceX’s Starbase AI Supercomputer Could Require 8–10 GW of Power, More Than Double Earlie - Benzinga",
     "published": "2026-12-01T10:43:16+00:00",
     "sent_at": "2026-12-01T11:23:58.065107+00:00"
+  },
+  {
+    "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "title": "Starship V3 build and test timelines point toward rapid cadence",
+    "published": "2026-12-01T15:44:49+00:00",
+    "sent_at": "2026-12-02T17:57:35.132411+00:00"
+  },
+  {
+    "url": "https://www.forbes.com/sites/jonmarkman/2026/12/02/nvidia--spacex-unveil-kyber-galaxy-to-put-72-rubin-gpus-in-orbit/",
+    "title": "Nvidia & SpaceX Unveil Kyber Galaxy To Put 72 Rubin GPUs In Orbit - Forbes",
+    "published": "2026-12-02T16:41:50+00:00",
+    "sent_at": "2026-12-02T17:57:35.132411+00:00"
+  },
+  {
+    "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/",
+    "title": "Elon Musk Is Putting SpaceX Shares Into Kids' Trump Accounts, and Parents Are Rushing to Claim Them. Here's What a Trump Account Could Be Worth When Today's Newborn Turns 65 - 24/7 Wall St.",
+    "published": "2026-12-02T16:24:00+00:00",
+    "sent_at": "2026-12-02T17:57:35.132411+00:00"
+  },
+  {
+    "url": "https://www.barchart.com/story/news/9103813/dear-spacex-stock-fans-mark-your-calendars-for-december-4",
+    "title": "Dear SpaceX Stock Fans, Mark Your Calendars for December 4 - Barchart.com",
+    "published": "2026-12-02T16:18:22+00:00",
+    "sent_at": "2026-12-02T17:57:35.132411+00:00"
+  },
+  {
+    "url": "https://www.theglobeandmail.com/investing/markets/stocks/TSLA/pressreleases/9105160/prediction-this-is-what-tesla-stock-will-do-the-day-a-spacex-merger-is-announced/",
+    "title": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced - The Globe and Mail",
+    "published": "2026-12-02T17:43:51+00:00",
+    "sent_at": "2026-12-02T17:57:35.132411+00:00"
   }
 ]

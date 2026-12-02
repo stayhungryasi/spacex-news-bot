@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aM0VCcEtCcW8wb2VSYU8zM2ducWdqTGtXbTVSQlVFenFITHdISHUzVllRRXdSNGtBcHVWcjYyd1VJTk9BcWRjeVdCYVFkVkJtWlE4cEp4eHMwUE4zakZGUlE4QnVHbUpnbVRUSTNYU0QzQkxiamRkdlB2OWsxVlU?oc=5",
-    "title": "Anthropic sued for allegedly training Claude on Elvis Presley's music - Mashable",
-    "published": "2026-11-01T22:26:19+00:00",
-    "sent_at": "2026-11-02T02:34:39.599104+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPckZlQklSTUE5MnZLZDM2U1RWbGFtQzRmVU1mTTk5YUVLNEVta3FmZnM5OWIxUW9DN253ZlctTGk4RFEybHFGQU9hXzNSdkE5SGZRbjNKLUd6RE9OaEN6NWkzd2dpcnRDRjdGR01DN0JyQWVjcFhkaEs5UmlmNS1oZV9VSVhjbHk3d0M3aHVwa0lfODdOZFF4NnVHSTBRUy1EZlE?oc=5",
-    "title": "Anthropic's internal AI use is now worth more than employee pay, at the prices it charges customers - Business Insider",
-    "published": "2026-11-01T15:00:00+00:00",
-    "sent_at": "2026-11-02T02:34:39.599104+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01ZU5qTkttUWgxLW5mbWVCb3lVVWZrQjRJLU5nbXozRjRhMDhmSGswckNlZGpMMWZwQlZHT3g5Mm1KM2JMaWQzcGFoRWg1d2N0dTlDQkhWR0RPa1puRWRfUlZXWXh6YmxOZDRKdEdWV2VFbXAwV3hzZnNzckptQQ?oc=5",
-    "title": "Anthropic says you can’t be mean to Claude. It’s not about feelings - CNN",
-    "published": "2026-11-01T17:00:16+00:00",
-    "sent_at": "2026-11-02T02:34:39.599104+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbnhoR3JwTHdGNnRUSE9VWnA5MF8tSUcwNDZsVkhMYkFhTDZ6UXRhVGd2X2RZT1luRTEtS1cybW55WGNYbUg0emRXU0J2eWpFaDl5aXlxOHl2Z2lBNE9vOGNwcS1QVXJad3JERXFzVFZQNE51MDZDS3NZVzZiMS03eHpWdE1qeWNVMUlSNTl2UXZpSWxQWmxJMmR2cXNFV2E3dTF4QjB2TWxtM0o5OUR5ZWdueTNzcFFRcTZHbEZQYnJzOTdjLVhaY0FmYk9ZLTRQb1pNVlMtV2ZFTU9CalVzZllpQ2F6TFVtQThVTDJiREpRWkhMbG5iQlpqQjBjaHRMaXlhTTExZ2VFQjB1dUJXLVZWWjc1NWE2SEVWRXc5enFaMVB6Z09yTTAzYmhKbW9jbVhaZTNiWXY?oc=5",
-    "title": "Anthropic’s Claude slashes pharmaceutical document review times by 89% - TechRadar",
-    "published": "2026-11-02T02:16:41+00:00",
-    "sent_at": "2026-11-02T02:34:39.599104+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSElMSXZHRmdUdHEtMTFuZU5NUGd4bDNzV0JsVzVxRFlFX1RGWDZINVhmZk13NTJ2MDNuV2xoUVN6LWhmV21seTVrMk43eFRoUHNmdURpRlM2cFRCNFFnV2h6cnVYWk5LNGFPcnBWUDZFRlppaDNkYnNJLTlXdzlGOWx6RkpwWHlsQWFwd2I0dW1CS2d5cUZVZWtLYWRYdHQ4anZrc2VMRzZ1elgxQS02NGFuMXVtTVVDakVCS3AyWmRLaFFNUmtvSGtIVnNBY2s?oc=5",
-    "title": "Anthropic renames Claude top tier to Ultra, scraps 5-hour usage cap for verified accounts - 디지털투데이",
-    "published": "2026-11-02T02:07:13+00:00",
-    "sent_at": "2026-11-02T02:34:39.599104+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
     "title": "Anthropic warns that it’s very close to RSI capability, aka self-building AI",
     "published": "2026-11-02T22:14:50+00:00",
@@ -970,5 +940,11 @@
     "title": "Anthropic’s 4 Lattice Papers: Why Encryption Is Fine - shattered.io",
     "published": "2026-12-01T11:29:56+00:00",
     "sent_at": "2026-12-01T11:55:09.244824+00:00"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+    "title": "Anthropic seemed poised to end privacy — then its research dropped",
+    "published": "2026-12-01T21:07:43+00:00",
+    "sent_at": "2026-12-02T05:41:20.038105+00:00"
   }
 ]

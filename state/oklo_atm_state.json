@@ -13,7 +13,7 @@
   "completed_alert_sent": false,
   "threshold_alert_sent": false,
   "atm3_alert_sent": false,
-  "last_run": "2026-12-03T22:36:42.559593+09:00",
+  "last_run": "2026-12-04T07:10:24.297041+09:00",
   "weekly_estimates": [
     {
       "date": "2026-10-05",

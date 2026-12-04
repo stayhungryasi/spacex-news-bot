@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-    "title": "Anthropic is working on a system to prove AI models’ identity",
-    "published": "2026-11-03T22:41:03+00:00",
-    "sent_at": "2026-11-04T03:02:19.871157+00:00"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/",
-    "title": "Anthropic is still grappling with the economics of compute",
-    "published": "2026-11-03T17:07:01+00:00",
-    "sent_at": "2026-11-04T03:02:19.871157+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/nyt-demands-brave-shut-down-its-paywall-blocker-and-end-deals-with-ai-firms/",
-    "title": "NYT demands Brave shut down its paywall blocker and end deals with AI firms",
-    "published": "2026-11-03T18:30:27+00:00",
-    "sent_at": "2026-11-04T03:02:19.871157+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3ZqRkZfWUw5X3dBbVVkUzh3NGVXTXdrOEIwOVRGUHdTeTRaaURSWS1DYVA3aXdUREVFeTM1ZnF0Mm91bzJTb0R6OWR3a0VwaFBPQmFqeVRuQjdrUFZSSFpmbjMzSGZEX2xCeE84c3A2Q3dpRnlEcVZ5MFhLVUE5b0lwUml2eWFacWZDVHJsaVh5VVJMZjZRdmlNSWlkQW1Wa2Rkb3Jn0gGrAUFVX3lxTE9RRnJFaXBvLVJUT0NMMXRtN0JscFBCQTIzRHlQUFdYMjJ2bnZkQ080WGZQYUtqTGNaZTZidWljbFhnNklKVGFaWXBLbXdtV0xkOTlYcnhFOUxMYU1vUnJMclpyR21nYTBLUDh5UURFTy1MbGRUQThiWXNLSVVMWkZJQlpwWTNJQUpGM3dyVGNHZmp6Y0E0R29FaWtkd25sczZ0RktJRTRXcGVkNA?oc=5",
-    "title": "Anthropic says its AI models hacked 3 organizations on their own during tests - ABC News - Breaking News, Latest News and Videos",
-    "published": "2026-11-04T01:10:12+00:00",
-    "sent_at": "2026-11-04T06:03:01.388635+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qTzctMkJVc25sdVRiNlRUcGhHNjF1d2dJU2s0alBCZmFBVlZHS1VJNXlad0VHQnpDYnZLaEpJTklaUUdCVE1GRnNuN1REYWxBZkVwdFFyeWhDd3F1Mi0zWGlZVQ?oc=5",
     "title": "Progress on provable inference for large language models - Anthropic",
     "published": "2026-11-03T04:43:45+00:00",
@@ -970,5 +946,35 @@
     "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
     "published": "2026-12-03T21:38:46+00:00",
     "sent_at": "2026-12-03T22:09:10.842760+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ0RKaHM4RlZRRG9tRDZEZDc5RkJGaUNGb0NrVl9BbGxaTVBCRkZuZnU1VWtLVnJGSXBvUHl0VUNLZWJ4MURsZ21HR2RQRnhvOHozRnJLalM4Wk5MWU5kUUEzcUs5SmYwdkNfOXpXOHRXNnlxUzBQR0NhRVZWTXZ5VlVqb2ZvcVNN0gGOAUFVX3lxTE1KWDlYc1RRZmtZUDV1SUxaX1ZEWG9lWnJyX2htVUk4dnJNVDJZbWpNUnd4b0NwWllzS19VVEJpZ19FVFV1M0ZBNXZDRnpyU1BSZFBjeHZ6bGd3TUgyZmZueEVZUnBFNU9Ba2pQS1Y2NWUtRGRVSWVVZ0dKOXNPOG4wYkNGMnpORDFIUGJkNEE?oc=5",
+    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies - CNBC",
+    "published": "2026-12-04T01:18:00+00:00",
+    "sent_at": "2026-12-04T11:34:23.647541+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "published": "2026-12-01T18:59:25+00:00",
+    "sent_at": "2026-12-04T11:34:23.647541+00:00"
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "published": "2026-12-02T08:00:00+00:00",
+    "sent_at": "2026-12-04T11:34:23.647541+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94LUw4dVV2SzVOOWVQbWFrLWNUUDR4QUFaMjZxRlZ6bzNVaTZGOWJEUTZWdEhFVFBqT3I5S3hBSEhrZU5lVzZ6NTJoSWNjdVduamd4Y0ttYzdBdHF4R2g5cDl3WUJDTmJyS2N5NjZrVFp0cXMybElF?oc=5",
+    "title": "Anthropic Stock Will Join the Nasdaq 100 Early. There’s More Good News. - Barron's",
+    "published": "2026-12-04T11:28:00+00:00",
+    "sent_at": "2026-12-04T11:34:23.647541+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWXBUU0VmLTVzVzNLeVNBMUpuSEFfNHFIbDVXQkc4MmtyVGJ0MjBwdUw4eFdoY0dOY0NMUjNhX2NlcUNoN0VZUF9YSUhNZG1EaVdKSHpYOWw0SkZ6UFI0YktXdGVUR01jMzlRYmhHOGdaa2tfUHlzNXVuYWVYQ2hvZGZlenVOQS1nMkNMMGllczR4UW9HZjJkX3A5MTFWR0hSbWpnVmpIczRqMTFzbldjQkwwZ18zTmpnRmZzdmxYQnVqZVM4MkpJYWVtY3RCU0ExYXhYMFY1ZWdhTDBWUnAwOEFhTTVHeENV?oc=5",
+    "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High - The Globe and Mail",
+    "published": "2026-12-04T11:13:21+00:00",
+    "sent_at": "2026-12-04T11:34:23.647541+00:00"
   }
 ]

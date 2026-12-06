@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
-    "title": "Claude can now analyze your spending with its new Personal Finance tool",
-    "published": "2026-11-05T18:00:00+00:00",
-    "sent_at": "2026-11-05T21:01:26.258401+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeU5MeHUxWDhnY0d4UE9OUFVjSWpLVnd1UEw4a1ZiY2EzaU85b2Q0NHFlRkFGMk9OakM1VjVVTzB1NnktZ3RKaW9MQ3ZlOTItV21ZcUd6WU9zQVRyZmRvN0FPYXRFbEZ6aDBCdENjZHRoV3pFWUJoelZEN2xaNkFKZUYxVXFhUWtjTjEtbTdKMnBxRVBUMFUwMmo3Q0ZhZw?oc=5",
     "title": "Anthropic is rapidly accelerating AI development amid slowdown calls, outside research group says - AP News",
     "published": "2026-11-05T21:50:00+00:00",
@@ -994,5 +988,11 @@
     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "published": "2026-12-05T19:49:32+00:00",
     "sent_at": "2026-12-05T20:20:36.896190+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "published": "2026-12-05T20:22:40+00:00",
+    "sent_at": "2026-12-06T03:10:00.612790+00:00"
   }
 ]

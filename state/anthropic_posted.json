@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeU5MeHUxWDhnY0d4UE9OUFVjSWpLVnd1UEw4a1ZiY2EzaU85b2Q0NHFlRkFGMk9OakM1VjVVTzB1NnktZ3RKaW9MQ3ZlOTItV21ZcUd6WU9zQVRyZmRvN0FPYXRFbEZ6aDBCdENjZHRoV3pFWUJoelZEN2xaNkFKZUYxVXFhUWtjTjEtbTdKMnBxRVBUMFUwMmo3Q0ZhZw?oc=5",
-    "title": "Anthropic is rapidly accelerating AI development amid slowdown calls, outside research group says - AP News",
-    "published": "2026-11-05T21:50:00+00:00",
-    "sent_at": "2026-11-06T03:28:43.885448+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wMDFpTC1odkNLZ3AxZk5sMUplMXhyU2MtSll2Z3J6a20tN3p5UjJuTF83T2xaNzlTbDJGQ1J6ckk2TUcyTWVRSUNETjZQbjhBa2R3cHcyQi1CRVJSQ3BmTHBYb1gtT2JNemw3bmt3?oc=5",
-    "title": "AI for scientific discovery How researchers use Claude - Anthropic",
-    "published": "2026-11-05T15:07:56+00:00",
-    "sent_at": "2026-11-06T03:28:43.885448+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ3RCdzFkbGNkOFI4VkJyZXpzTUxwbHhpR3FVd1FQWG9fTWtOVUVoX25ndXA1bmwydC10bkhGRWRMNDZBQWJ1Vy1mazlEdl96YVByZEdaQlEwX1NuSkhvRjZ6Tktld0xVVnk2S3F6MWswcy00MFNheElqY0xvMlJaWDlNSm9BUGM4YUhpUG11bWYzMGhYNGR3RnU2NWFlaVNJYnpuVzhMclFqdHBPajl3UldyOXdiNW5IbVBVRzJFajRJV0Fvdy14alU3b0lTWXBMVndv?oc=5",
-    "title": "Exclusive-AI backlash could threaten Anthropic IPO timing, potential investors say By Reuters - Investing.com",
-    "published": "2026-11-06T03:19:55+00:00",
-    "sent_at": "2026-11-06T03:28:43.885448+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUpjRmlweTI2TkhuVVZNbHFhQkNJWmVRWFlTTlV1b1huV0FMeTBNNlVhN29ucF9CajE1bmVhbm50bVR0M09OMGpwTGkzMlZWTVBTZzBuOVNuTWxraWgxMzdTdHk0UWluX3BCWkpWRTJFX1RGTmI5WWpYYklwUUViOVd5MGFKQ0lZMU1BTElOQ1ZvUjZKelU1WWdjMVhIdWIwOEM5cFMzRkJNN05ySlliMFRoeTk?oc=5",
-    "title": "Anthropic IPO Valuation Could Fall to $1 Trillion, May Delay: Report - Tema Photonics & Optical ETF (ARCA - Benzinga",
-    "published": "2026-11-06T02:52:36+00:00",
-    "sent_at": "2026-11-06T03:28:43.885448+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZFNja3hJcV9heUJDbmZMZDA0QWVsbGxDMEQxWEh1dFNmcUJkSWF3VHJYVTM5TVZtcTNjYy1wbUtxcTRUSDhnWkRDN1BTWmg5Vm5QYnU3VkxYcW9nclNjTEFaRjhWcGZ5ajktTTF5WThDU3dfeEExUGZ5VENmbHRENGROcy00VHppYkxhZlVXalg0MjBkR3EwR2tYQVNkS3dPUzdrbjZmaDRScm1IdlQ3SDAyNjhwM3M5Nl92MEZ1NlNKVVVwTkJR?oc=5",
-    "title": "Anthropic Claude can now analyse your spending, but its access to money is 'read-only' - Firstpost",
-    "published": "2026-11-06T02:36:15+00:00",
-    "sent_at": "2026-11-06T03:28:43.885448+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQUNVYk03WEg1anJqMFdVd0hwa2E4MTNzTDdTQmM1Y2NQanplejhaRERoWGxNemgyNjNJREVwaEt6RFJiM2hfQjdBdkFRZ3ZZUFZHbm1yRWcwV0xUSmo5b29QZzd2Rmt3QUNfaUdLUXpQbEhpTFE?oc=5",
     "title": "Project EVE: Claude plays MMORPGs - Anthropic",
     "published": "2026-11-06T20:52:05+00:00",
@@ -994,5 +964,35 @@
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "published": "2026-12-05T20:22:40+00:00",
     "sent_at": "2026-12-06T03:10:00.612790+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1QzaVZldGdaRG9lc1lsUkRRWkZuaTdraF9SQXN3eHlvN2o0SzlVaUZEbDY2M0syczJtVzV3VGI3SThPUDd6WW9UVnp3QlEzaExYVnlRRjQtemJ2bUFvNFlQa2h6YVdSRGttZHR6M2h2aG5DYl9vS2VXRzJJNHF2T05OX3N2MEZndThXRGctRi1RR3poRUIyRWNOeS1RMVpx?oc=5",
+    "title": "OpenAI, Anthropic Cryptography Fix Moves to H1 2027 - shattered.io",
+    "published": "2026-12-06T03:39:01+00:00",
+    "sent_at": "2026-12-06T04:00:12.632808+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0pFZE8xNlp5TldpTnA5aHgtY1h5WUREek9yd2F6cURhNlM2c0xfMGhzT2ZBRnF5NmtxNkhMZXo3aXlYSGJCMVZCMTNnR0xqZUNfeHZ4TmtiVnVvNE4zUlBDaFFmWERNWHZDS28xbll2a2dJX3VPdmZYZ3duWUZVZENNN1JQemExVGFHaDlxX3hlcW9Ya01rQ2dCWQ?oc=5",
+    "title": "Anthropic, OpenAI AI Models Find Crypto Flaws - CASRAI",
+    "published": "2026-12-06T03:07:04+00:00",
+    "sent_at": "2026-12-06T04:00:12.632808+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfOXJUcXBNVmUyMEdvVUFONWxzSk95QVkyaURYcG8tUlhZcUFXS3hKWWxQemhlMUpnSEY1N1ZRd2pTdw?oc=5",
+    "title": "EU plans AI Act probes into OpenAI and Anthropic, posts citing Bloomberg say - Digg",
+    "published": "2026-12-06T03:02:37+00:00",
+    "sent_at": "2026-12-06T04:00:12.632808+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JWjhsR2FQUGQ3S3ZnaGR0WVB0WnppWDNWY3JUeVZDdTNlV3B5bjI0STJGTDVRc0dQVEU5WVY5R0g4TW96bkxBVTR2c09vVmIwTVRhSXdFODM?oc=5",
+    "title": "Bitcoin Lost a Quarter Before OpenAI and Anthropic Called the Flaw Old - Cryptonews.net",
+    "published": "2026-12-06T02:43:35+00:00",
+    "sent_at": "2026-12-06T04:00:12.632808+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVk9hOU9uN28wM1hxdEliR0Y4Q3RFbm04RjgxY1NWaThXdktkaWg4YVBSX3I3RURoaVlKYmhRTDZ0Rzd2ejFoUEJrbFdralpqR2xSblRxM1dFOEdOUjN0YzVfeTEzRWtuSlQwWk1IY1hUTDJNanpPbUtPVDJyOE9vWVVpcTJxeV9vTFViLVN6WU1VX21mcVVz?oc=5",
+    "title": "AI Encryption Weaknesses: Anthropic, OpenAI Migrate by 2027 - shattered.io",
+    "published": "2026-12-06T02:18:57+00:00",
+    "sent_at": "2026-12-06T04:00:12.632808+00:00"
   }
 ]

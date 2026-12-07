@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zQUNVYk03WEg1anJqMFdVd0hwa2E4MTNzTDdTQmM1Y2NQanplejhaRERoWGxNemgyNjNJREVwaEt6RFJiM2hfQjdBdkFRZ3ZZUFZHbm1yRWcwV0xUSmo5b29QZzd2Rmt3QUNfaUdLUXpQbEhpTFE?oc=5",
-    "title": "Project EVE: Claude plays MMORPGs - Anthropic",
-    "published": "2026-11-06T20:52:05+00:00",
-    "sent_at": "2026-11-07T02:52:43.020593+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcWdnSE1HT3NiM2VseHpuNm1iTWZvWnFJNlpnUklnN3Q0THpTdXR3MUpxZ0NGRDM0SGJHTFZmQ0xaLXgwcFRFTnlya3dVb2txamh3TVVpd2xoSWN6cE1xZ0FhZm9aQ2xqR0NXZnJoNjllSEpPbHZQYUdvc3R5ODZ2SDhHa1NhTzdmVzI2eEZ0RDRFanlCQmI0aUNfdm5NdEQ0WUhYbU0yNUwwVnkzT0JwOUlsTEMtR2s?oc=5",
-    "title": "Anthropic’s IPO Seen as AI’s True Reckoning - Bloomberg.com",
-    "published": "2026-11-07T02:01:58+00:00",
-    "sent_at": "2026-11-07T02:52:43.020593+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlVlZTFDbk5DZ09La3pxeE9DSFZkRjRpajIxV0RVU2x1b0FmSlpUc0EwdEtpRXhQNmVQVHVwQ25jMDNJZlZfUWw0c1Y3WlFKX0NTa0dSbk0tODBzb21sS19SaUxQZm5kaE5yMmVjbDllbTNXR0RyUFEyb1AtVlZERXBweEZ6elRSeFVHMUR1SWhsVF9hLXlLaTZoTDJEQmI0eGV2dnJtX25Vc2hnaXVQQ0VGVFk0Umx6Y1N4TQ?oc=5",
-    "title": "Can Teammate AI Be Trusted? Questions Raised by Anthropic's 'Sabotage' Experiment - Inven Global",
-    "published": "2026-11-07T01:23:43+00:00",
-    "sent_at": "2026-11-07T02:52:43.020593+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVV2MmJnQVdxRkgtcmdrS2JNeUNWOGZfOV9hdi1yVG1WTXAxd0RWSlpJN3lZSFRwOUxvS1BSVjY5eTJDdHJYZFRaY0U3aTNfTURBYUdUbGRBVzJadXJmMWZGdzZjV3c1RGlWb3dBT2RDZldOUGxWLTlQcDVQMGhxX3NhclJidXg4WkRVczFhRUtHWi1VZTItcDIyRnRIOFZadDNwd1l5SU9IVmt4dU94XzVtckhadw?oc=5",
-    "title": "An unreleased Anthropic model just helped solve a major quantum-computing question - Business Insider",
-    "published": "2026-11-07T00:49:00+00:00",
-    "sent_at": "2026-11-07T02:52:43.020593+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yTl96WG92c29IdFAtUW9FWXhGRDNRaFhyVXVEb1ZWMHNTTzRpcTk4cVBYbGJQSGc4S1R0c0RXSnVuUVA4LUJZc19IeGlzb3dlZFo2TWFxb3JNd0I1Q29mcXpKQ3hLS3Jka1VIRFp0aE1rTzlMN0E?oc=5",
-    "title": "Anthropic's falling IPO valuation raises stakes for broader AI trade - Axios",
-    "published": "2026-11-07T00:07:43+00:00",
-    "sent_at": "2026-11-07T02:52:43.020593+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rLVltMFY0UFlmby1uSWtsdF9VZHpwWmNqUWZ3dFpTUDZKd2ZfZTVZRHl0aE5OdGxvLUt0OXc3WXZvLWdjSkNQZEpvSk9jNVJYUWlZZGpHZ0Q5Z2hQNFpDZ3JjZl9DUGROYXc0NWE4aWZfYnREX1ZMT3VGT3RaUQ?oc=5",
     "title": "Teaching AI to build scientific models - Anthropic",
     "published": "2026-11-06T19:03:59+00:00",
@@ -994,5 +964,35 @@
     "title": "AI Encryption Weaknesses: Anthropic, OpenAI Migrate by 2027 - shattered.io",
     "published": "2026-12-06T02:18:57+00:00",
     "sent_at": "2026-12-06T04:00:12.632808+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVjdFaGZiNWhzU3ZxV1NKM1NOVlFQNEcwR3E1RjZHLVFxbFFYTnFRbjlVTnoxc05WNDVaa1MwcFlSa1lpSTE2c1k5NHRGajhhZS12SDctUG12alh4X1l3YmZFUHdGTkRoTkx6QWJIZFFhT2RoM0NnZDZHcWN1ejh5YzJ0cWk4TkkxWlg3R1dFWHQzc3N4ZE9qdkxpTDR2OWtERDV1WUxNTDZlLTZXUXNUZDViRFFxN3V3TnZFbjRydDVIb3VfSnZXdTZ3?oc=5",
+    "title": "Anthropic CEO Amodei calls for global, verifiable AI pause, including China - Investing.com",
+    "published": "2026-12-07T04:13:13+00:00",
+    "sent_at": "2026-12-07T04:19:47.203929+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDJyVXU2eTNzVmlobTZPYkg0MkhaZ0M2ODRwLXJtU1NJakJUWEVuQ0xfeFFfeXFidlFVSC1fUUVGc0tQY3VRWVpLMXB2U2VmXzZ2UmlrWnNfSjlNcW12ZllSd0hCeXNPSXJrNjFndG5jQ2E1ZjBrTHRtVWE1WktUMUVQU01sOEtKaHBWS1Zsdnp6TklhOGFjMjcwNEdxVDRMU3ZlZ3pJZWtYM3BpSlk4eXMtUmlxRWJockVMXy0tcw?oc=5",
+    "title": "OpenAI and Anthropic: We Found the Flaws in Cryptography Which Spooked the NSA - PCMag Middle East",
+    "published": "2026-12-07T03:46:55+00:00",
+    "sent_at": "2026-12-07T04:19:47.203929+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3FBMjVFWnRfdER6d0FBY2ZHZDdQRFBGWU80X1EwLTR1Y3dyUFM3aXhiZmlPaVdiT0VXVUNkaVJ1T2ZrZmtJWnpKclhHSzV5SFEybmV5dFR6MmJSSGVwU0I0akNhQlBwbTI4a3lqRTVDd2F3dXZTZGo1ejE3ajFRMmlnVHVQYnBBSXZ5QUpnR2pBQQ?oc=5",
+    "title": "OpenAI, Anthropic Move to Post-Quantum by 2027 - Briefs Finance",
+    "published": "2026-12-07T03:45:00+00:00",
+    "sent_at": "2026-12-07T04:19:47.203929+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQaWRFdXFRLS1vVm9rWkNGck03UDRpUDA0c2ZzVFVZRk1Wb3FJdjBEYnYxNjRHdjVpQVZ5d01TeFlPeUtHRUhiTHZDNW9tWWNCSU8tMWZ0NE5FdVNCYjVmbmoySXVSM2J4c0Z0dVh1UFVPZS1pRDhGd3hoTVZGeElGWTR6cG9QNzFQWDhoV0IwQ2g3eWJSZV8yNloyLTN5MmJMYkFZT3M5a0g1Qy1TQ1lZRlRvUExuZlpDZ3dfN1NsWXRDeWFnRDJKcXhmODVXMTd1YU44aHV3bmVMbnNmaUQxbkZEZHVnQnhQSlBCd242cHppcnZrRDZPWGZjNlJseUhxZjk5YzZGN05mbkh1Tlg2c0NNM1FILURxbUNRQ28tYy1vY0RLa2NGQ3FhZ19ObUt1MWdkZjBGajhxaE90bWZaT0JkRUk5QWxPRW9WUUJ5bzNmRlFiWlBmc1l4UnRzN3lfWXplTnhvc2Jwd0ZmNDRlQnBYWFVwek1EVmt0R1pWNWJWZU81UUlUdnpnX2bSAZIDQVVfeXFMTVZBbFBuV1RqT1JiTEZ6V0pvVGhENUdEQ0t3X3FiWWZ3bzBWLWNUb3pqd2x4NGFYd0JERHVmZmtWWC1lVHFSNFJXUFBWeTJEdnhLU2ZFMk9LeklVSEJDMWhiUkxLZkJUdlZHOXk3YU16UHd5ZDBaY0R4ZFRlVWVXZ1pOVGJhZWFXVDhPdDNLaEVIdE1qa3IzcGNjUk5aWGJ5dF9PVjg2bHRLbVc5OXFnQmFpZTNlY0NjNElaZm5CNzRQdUlfd3ljN3RqZUlVcGhmbWxpTVk2QU51Rzdabjk4S3g4NnlEemVvdVdETXRELURnQlFRZFN4cmdoUWIzTWRXenFnRWJXdGpGc21RQkZnaWNMdmFvQVRQMXA5OUlvOVhMY2FqTDczMEJON245TXdNVnZudTZvS1h5N1FTbl90ZmxsU3pDcWg0cHAxX0VWT2dENDBkY3B6OXdvTWJvMTFwclNxN1o3UnczUUhTUWk3MXp5SkJSSHBmdGRzN1lEdlZoYXdqZy1HRjZTeXBQcUgtMFZn?oc=5",
+    "title": "US National Security Agency is planning new rule for OpenAI, Anthropic, Google and all other technology c - The Times of India",
+    "published": "2026-12-07T03:38:00+00:00",
+    "sent_at": "2026-12-07T04:19:47.203929+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPLVRseWJOOXkxckc5U0hSSFlYc3JPZUdiZC1LNTcyODZkY21BT3F3Q3VuNUtxYlhaNS1YUkJ3MGNHV25RUERZNlRkV0dpVVUtanotSjhpX3pTRVphVUt0VlBzbHhWYVF2dlM2bUhzTGFpSk0wQ3pycFc4YnhwVFN3enlwbTB1UmRjRmV0Ri1kaXBUQ21NN0l5eEl0SFNHYmhjbG1vT21fdE9FbFlEcE9BN0hZVVR2UkswOGR3elhmeXJ3S09yYmpIX1hoUTM0b3lMajd3cm1LY1dyRlA5NGh1UkZ4Wmt0THZYWDl0NlBmcE1zVGtiUnJ1VXhwN18wazVKYXpWLXZ5dlhLRmUxeVZOQUowQ1k3MW1ka2VibVNHN0ItQW5FcEsyS3hvTThISy11akhiV1ZJb3N2bGE1bEVDMzdXRi11WlF0QWx6T090MUdXTjNiaUJtMTN2NW9wbjjSAeQCQVVfeXFMTlhWTjE0Rmg4NExhb3JsOHd0ajBvbXc3VzV0VnJBUmU5RlczZkR3R19nLVZnRzBrd2dmVGJYQzZZcVpobE1OdVNUTkxWdmNKc3d4dmdJS0l2bnJSQklXRHJZalJmSjFGNE5KODBlVGtqb2c3Q2NZRlN6Vlh1Z0RIb0x6U3AyY3JqVzFDVm1jOW92ZF8zam4tZ0Z3V25NRzl4RDFhSlR4NUUxS1Z5bHFnZkFfWmNLNXVrNFhyUlhfZTRJTjNjTC15S1lzMFNTUVpaTUVzQ2JJMXZ5clRfTGRXQjFDSDhBNFJRUUFONVNZaDE3aGFmb1AtZzFNS2xQQXVCMG13SnQ3MnlDQm9Oc1dmTU9UR3dsVXp6VHZibHNXYnlfV0FkMk5lcEM5TDRYYndzbmFWcW1LREtxeV9aUjlkTWJfaTAwT1lhVGJZZzdRTDdCYlFHeDBFMmc2aXRXNFNUVzBDeUc?oc=5",
+    "title": "OpenAI and Anthropic to everyone: Stop getting scared, these weaknesses 'are in the underlying mathematic - The Times of India",
+    "published": "2026-12-07T02:44:00+00:00",
+    "sent_at": "2026-12-07T04:19:47.203929+00:00"
   }
 ]

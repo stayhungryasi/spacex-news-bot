@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://www.spacex.com/launches/ussf627",
-    "title": "USSF-627 Mission - SpaceX",
-    "published": "2026-11-07T15:04:25+00:00",
-    "sent_at": "2026-11-07T16:28:48.024614+00:00"
-  },
-  {
-    "url": "https://www.theglobeandmail.com/investing/markets/stocks/SPCX/pressreleases/8721039/spacex-director-donald-harrison-resigns-from-board/",
-    "title": "SpaceX Director Donald Harrison Resigns from Board - The Globe and Mail",
-    "published": "2026-11-07T22:11:09+00:00",
-    "sent_at": "2026-11-08T01:57:58.541173+00:00"
-  },
-  {
-    "url": "https://fourweekmba.com/ai-texas-records-said-to-show-a-spacex-starbase-supercomputer/",
-    "title": "Texas Records Said to Show a SpaceX Starbase Supercomputer - FourWeekMBA",
-    "published": "2026-11-07T20:07:49+00:00",
-    "sent_at": "2026-11-08T01:57:58.541173+00:00"
-  },
-  {
-    "url": "https://www.basenor.com/blogs/news/nasa-and-spacex-are-building-a-moon-base-heres-where-things-stand",
-    "title": "NASA and SpaceX Are Building a Moon Base — Here's Where Things Stand - BASENOR - Tesla Accessories",
-    "published": "2026-11-07T19:06:14+00:00",
-    "sent_at": "2026-11-08T01:57:58.541173+00:00"
-  },
-  {
-    "url": "https://finance.biggo.com/news/fbc49dba-027e-4529-9133-c2c71a4102fc",
-    "title": "SpaceX's December Unlock Looms as Morgan Stanley Sees Stock Trading Below S&P 500 Multiple - BigGo Finance",
-    "published": "2026-11-07T21:25:00+00:00",
-    "sent_at": "2026-11-08T01:57:58.541173+00:00"
-  },
-  {
-    "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-googl-expands-spacex-stake-191144041.html",
-    "title": "Alphabet (GOOGL) Expands SpaceX Stake to $69 Billion and Deepens AI Ties - Yahoo Finance",
-    "published": "2026-11-07T19:11:44+00:00",
-    "sent_at": "2026-11-08T01:57:58.541173+00:00"
-  },
-  {
     "url": "https://www.basenor.com/blogs/news/spacex-booster-1067-hits-37-flights-a-record-no-rocket-has-touched",
     "title": "SpaceX Booster 1067 Hits 37 Flights — A Record No Rocket Has Touched - BASENOR - Tesla Accessories",
     "published": "2026-11-08T02:03:54+00:00",
@@ -982,5 +946,35 @@
     "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
     "published": "2026-12-07T13:20:40+00:00",
     "sent_at": "2026-12-07T15:28:38.686799+00:00"
+  },
+  {
+    "url": "https://azfreenews.com/2026/12/mendoza-opposes-50-billion-spacex-project-despite-revised-water-and-infrastructure-plans/",
+    "title": "Mendoza Opposes $50 Billion SpaceX Project Despite Revised Water And Infrastructure Plans - AZ FREE NEWS",
+    "published": "2026-12-08T07:36:09+00:00",
+    "sent_at": "2026-12-08T07:59:05.794940+00:00"
+  },
+  {
+    "url": "https://www.tradingview.com/news/stocktwits:6455b8be6094b:0-spacex-partner-t-mobile-sees-little-or-no-demand-for-10-starlink-add-on-verizon-stands-by-500b-cost-warning/",
+    "title": "SpaceX Partner T-Mobile Sees ‘Little Or No Demand’ For $10 Starlink Add-On — Verizon Stands By $500B Cost Warning - TradingView",
+    "published": "2026-12-08T07:14:00+00:00",
+    "sent_at": "2026-12-08T07:59:05.794940+00:00"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+    "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement - The New York Times",
+    "published": "2026-12-08T06:32:19+00:00",
+    "sent_at": "2026-12-08T07:59:05.794940+00:00"
+  },
+  {
+    "url": "https://www.tikr.com/blog/musks-own-spacex-lockup-expires-in-june-next-year-his-first-unlocked-shares-go-to-kids-with-trump-accounts",
+    "title": "Musk’s Own SpaceX Lockup Expires “in June Next Year.” His First Unlocked Shares Go to Kids with Trump Accounts - TIKR.com",
+    "published": "2026-12-08T04:21:05+00:00",
+    "sent_at": "2026-12-08T07:59:05.794940+00:00"
+  },
+  {
+    "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/",
+    "title": "NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope",
+    "published": "2026-12-08T02:45:00+00:00",
+    "sent_at": "2026-12-08T07:59:05.794940+00:00"
   }
 ]

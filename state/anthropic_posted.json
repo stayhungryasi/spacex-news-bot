@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rLVltMFY0UFlmby1uSWtsdF9VZHpwWmNqUWZ3dFpTUDZKd2ZfZTVZRHl0aE5OdGxvLUt0OXc3WXZvLWdjSkNQZEpvSk9jNVJYUWlZZGpHZ0Q5Z2hQNFpDZ3JjZl9DUGROYXc0NWE4aWZfYnREX1ZMT3VGT3RaUQ?oc=5",
-    "title": "Teaching AI to build scientific models - Anthropic",
-    "published": "2026-11-06T19:03:59+00:00",
-    "sent_at": "2026-11-08T02:32:24.749353+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BNElfX1h3dWcxZ0dzSXNOOFRaQkVodXNhcVFHN1F0YktiZWlYSDFtSmI1SHJVSW9oWTVFWFJaVzdRMVBydU84NG5EYmhERUxmZGhtRkJGVUNxQQ?oc=5",
-    "title": "Anthropic Fellowship: Eligibility, Funding and How to Apply - CASRAI",
-    "published": "2026-11-08T00:09:53+00:00",
-    "sent_at": "2026-11-08T02:32:24.749353+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMXhJZ2kwTmdKc3NxNDZNZFN0UU9vVnNuX2I0NW85NVRTa00yWFBvRkJ3alRJVjBvYkVDaU1zT2J4Y21Ua1U4WlRkbUw3UTVLYk5BU1QtRmVGcmZ1VVhmcWtBT2RZMlhyRGIzNnpsaVJmeW5fM1E?oc=5",
-    "title": "Anthropic's Model Progress Has Doubled in Speed, AI-Assisted Research Likely the Main Driver - BigGo Finance",
-    "published": "2026-11-07T22:55:00+00:00",
-    "sent_at": "2026-11-08T02:32:24.749353+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jZ01rTXFWLXR6Qm1oSTRaSlRKV3pZSzlVaGU4NHAwZnhYSXVlWUx4c3ltUERjNzZ1OG5pazY2QjlSWHRPbG9KYWN6bEhySmJCcU1BTUpTUUlEWXhtYWVZSmNiSWd3eTZIYjNEckxSaVl4RXVveGc?oc=5",
-    "title": "Anthropic IPO Valuation Slashed From $2 Trillion to ¥206 Trillion as Investors Drive a Harder Bargain on Revenue Multiple - BigGo Finance",
-    "published": "2026-11-07T22:25:00+00:00",
-    "sent_at": "2026-11-08T02:32:24.749353+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ic1Rfd3RqLWdONU1HclJkSmpTMTRwbUZzUHdtclliZEN4ZjVrZ1JwM3Y4dWg5Ymp3WFpqMGdia3VIdmFBdXoxWWtDczNmcTZLUnZfS2RIN1pMZnU4bVRGU2xEaDFQMzVYLTFBRGRpT0JHdXZnUzJkWk9TcjFXTXM?oc=5",
-    "title": "AI Daily: Lenders Price AI Risk as Anthropic Readies IPO - FourWeekMBA",
-    "published": "2026-11-07T21:17:49+00:00",
-    "sent_at": "2026-11-08T02:32:24.749353+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhoaHlMZk8tNWhZWlFEczhOc1FpNnZjcnlZTF9MUDJrVG5mb2NvUkdzZlBldmx2YkhEMkQtdVRuaXpWYkhTcDd2N3VLWlFvLW81S0ttcWxKTUlkdXBOMWRNZUIzS0o4ZVM1Y1dpbUIxRG4waXdxRVlncjJiVTM2TGtTZ0g?oc=5",
     "title": "Anthropic strikes $3.4bn deal to generate gas-fired power for data centres - Financial Times",
     "published": "2026-11-08T11:00:09+00:00",
@@ -1006,5 +976,11 @@
     "title": "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement - Euronews.com",
     "published": "2026-12-07T10:42:33+00:00",
     "sent_at": "2026-12-07T15:02:45.282741+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+    "title": "Can coding agents accelerate social science? - Anthropic",
+    "published": "2026-12-07T20:15:35+00:00",
+    "sent_at": "2026-12-08T04:57:38.671639+00:00"
   }
 ]

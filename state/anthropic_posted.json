@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-    "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-    "published": "2026-11-09T19:24:51+00:00",
-    "sent_at": "2026-11-10T00:13:38.861514+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
-    "title": "Claude Code is accidentally exposing secrets all over GitHub",
-    "published": "2026-11-09T17:24:26+00:00",
-    "sent_at": "2026-11-10T00:13:38.861514+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCTmk0c0tyNmVjUlFGNGlCZUtLSkxDQS13Unc1LUVXanhOVmt2a2xTLUQ2Vm5LZ2RLQnMzVUhUQXFLTVBfd1VQZi01V0ppVkZLU0VIcXNJT3V3Ul9ZSEFUS3l6S2ZLY0tHOVgxNw?oc=5",
-    "title": "Claude can design electronic prototypes from start to finish - Anthropic",
-    "published": "2026-11-09T18:58:57+00:00",
-    "sent_at": "2026-11-10T00:13:38.861514+00:00"
-  },
-  {
-    "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-    "title": "Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
-    "published": "2026-11-09T16:56:54+00:00",
-    "sent_at": "2026-11-10T04:39:46.297041+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRkN3N25qSjRmRHJCZXNoWW9UaEdHNmh0NnEtUzhqS3lKV0tzS0sxSFBWMW5nZDl2WnR3ZzNSQW53WFVkMkszNE1lbGlKUHRnSUNVUVprUUFYOUJ2dzR5YVRob05vbzE2cHNITUZpSHJLRHhoWko2dDFyZFpnMER1dHJXcDR1ZHJNTlQ4S0NTWEk5azJ2WUE4b0Q4WV9KSmtOSnJSV3QyVnQ4RG5rM2NfaU1fZWlEbWM5bkF1VEZjclMzcU1TdlpOMDFMdnZjQV81bkZIbUFEMkZaaDBXaFpaa1FkTkpJSnFqeXlKd1NFMEQ5MWE0VmtsOUs4NWNHM3c?oc=5",
-    "title": "Anthropic Retracts Reported $70–$80 IPO Price Range, Says Pricing Update Is Coming; Listing Expected Next Week - Stocktwits",
-    "published": "2026-11-10T04:32:00+00:00",
-    "sent_at": "2026-11-10T04:39:46.297041+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMTFiM0JpcDNTcGI2SDlKQnQ3Qlg5azNJaEswRTZnQXFDWmo5SDB2Yl9UMFlJRHI5NmhWcnAwOFM2a3JjSExGemJobF81RFNYRFNRRnozYWNTeG5sQi1waU5nTWlRUjlhbkZGbTdGLS1hZzgycHczLU16WmVBNmhiTEJjSkRBNVh0cVk0?oc=5",
-    "title": "Anthropic’s IPO Paperwork Went Out, Then Got Walked Back - Finimize",
-    "published": "2026-11-10T04:02:27+00:00",
-    "sent_at": "2026-11-10T04:39:46.297041+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uZWw4d2ZSaVJwb0J1am9GZVlxMkh2dHVJZHlOQlkwZno3T2pnaUR1aEh5TEliTjZUS1lUT0U2T0dPUnpjbVJMUTZ3emd1SHBFRV9HTUJKLUYtOGM?oc=5",
-    "title": "Anthropic's Fable 5.2 Clears a 75-Pull-Request Backlog in One Weekend — and Costs Up to $20,000 a Build - BigGo Finance",
-    "published": "2026-11-10T03:53:55+00:00",
-    "sent_at": "2026-11-10T04:39:46.297041+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVWFYZm9vQnJRdGNiNjJEcU5Ea1N5ZWU0ZmNBSzVlWkpucTd4cUZwcmJwa0Q1c0xLdHgzeXZ1c25nZHUwRnJma0pURUlBNVYzNnFxMXlLYVhpYXJkaFlSZGVObkd0SWpoVVMzMXlmZTdFQVFIQ3FfMXdjemtoTEd4TXlRM0VNZTk3VGFlU0twMjZEXzJvSkdtMzBTTTA2ZkVpTklFNWpKUU5BYlhCd202YTVsWDhTeEhqVW9qYXZEUDZMYUY4THV2UjV2ckRvUk5j?oc=5",
-    "title": "Anthropic Pushes Ahead With IPO Next Week Despite Market Selloff: Report - Tema Photonics & Optical ETF - Benzinga",
-    "published": "2026-11-10T03:52:51+00:00",
-    "sent_at": "2026-11-10T04:39:46.297041+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
     "title": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
     "published": "2026-11-10T14:01:39+00:00",
@@ -1000,5 +952,11 @@
     "title": "Anthropic bars use of Claude to develop ways to break encryption - PRESS Insider",
     "published": "2026-12-09T07:00:00+00:00",
     "sent_at": "2026-12-09T07:43:39.201087+00:00"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "published": "2026-12-08T19:45:07+00:00",
+    "sent_at": "2026-12-10T10:19:03.605073+00:00"
   }
 ]

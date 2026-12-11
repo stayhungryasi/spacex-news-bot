@@ -1,47 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/space/2026/11/the-us-military-seems-to-be-getting-nervous-about-the-launch-supply-crunch/",
-    "title": "The US military seems to be getting nervous about the launch supply crunch",
-    "published": "2026-11-10T23:02:39+00:00",
-    "sent_at": "2026-11-11T01:57:28.470998+00:00"
-  },
-  {
-    "url": "https://www.digitaltrends.com/cool-tech/spacex-starlink-mini-2-launch-battery-life/",
-    "title": "SpaceX unveils Starlink Mini 2 with a removable battery that can last up to 4.5 hours - Digital Trends",
-    "published": "2026-11-10T23:19:18+00:00",
-    "sent_at": "2026-11-11T02:26:26.702532+00:00"
-  },
-  {
-    "url": "https://hoodline.com/2026/11/spacex-loses-bid-to-force-fired-engineers-harassment-claims-into-arbitration/",
-    "title": "SpaceX Must Face Sex-Bias Lawsuit, Court Rules - Hoodline",
-    "published": "2026-11-11T02:07:43+00:00",
-    "sent_at": "2026-11-11T02:26:26.702532+00:00"
-  },
-  {
-    "url": "https://interestingengineering.com/energy/spacex-singulus-hjt-solar-cell-production-line",
-    "title": "SpaceX orders 100 GW/year of solar gear for its 'sentient sun' plan - Interesting Engineering",
-    "published": "2026-11-11T01:59:00+00:00",
-    "sent_at": "2026-11-11T02:26:26.702532+00:00"
-  },
-  {
-    "url": "https://www.hartenergy.com/technology-and-innovation/he-spacex-gas-power-plant/",
-    "title": "SpaceX Plans $24B Texas Power Project to Fuel Computing Ambitions - Hart Energy",
-    "published": "2026-11-11T00:21:28+00:00",
-    "sent_at": "2026-11-11T02:26:26.702532+00:00"
-  },
-  {
-    "url": "https://www.thestreet.com/investing/spacex-biggest-business-this-quarter-colossus-2-computing-contracts-not-rockets",
-    "title": "SpaceX’s biggest business this quarter may not be rockets - TheStreet",
-    "published": "2026-11-11T01:07:00+00:00",
-    "sent_at": "2026-11-11T02:26:26.702532+00:00"
-  },
-  {
-    "url": "https://x.com/MarioNawfal/status/2120441416958763197",
-    "title": "🇺🇸 SpaceX released footage of the flight that took Starship to orbit for the first time carrying actual cargo. After years of development and more than a dozen tests, Starship successfully deployed a full batch of next-generation Starlink satellites. Despite an engin - X",
-    "published": "2026-11-11T09:00:04+00:00",
-    "sent_at": "2026-11-11T09:29:13.702261+00:00"
-  },
-  {
     "url": "https://gizmodo.com/spacex-loses-appeal-to-force-sexual-harassment-lawsuit-into-private-arbitration-2000838724",
     "title": "SpaceX Loses Appeal to Force Sexual Harassment Lawsuit Into Private Arbitration - Gizmodo",
     "published": "2026-11-12T02:52:24+00:00",
@@ -976,5 +934,35 @@
     "title": "The public owns Boco Chica State Park. Don't sell it to SpaceX - San Antonio Express-News",
     "published": "2026-12-10T10:04:57+00:00",
     "sent_at": "2026-12-10T10:59:13.733477+00:00"
+  },
+  {
+    "url": "https://keeptrack.space/x-report/spacex-brief-2026-12-11",
+    "title": "SpaceX Pitches 10,000 Starship Launches a Year - KeepTrack",
+    "published": "2026-12-11T09:04:39+00:00",
+    "sent_at": "2026-12-11T11:52:57.174885+00:00"
+  },
+  {
+    "url": "https://shattered.io/spacex-cleared-free-airline-launch-airspace-data-10-day-notice-dec-11/",
+    "title": "SpaceX Cleared: Free Airline Launch Data, 10-Day Notice - shattered.io",
+    "published": "2026-12-11T10:20:43+00:00",
+    "sent_at": "2026-12-11T11:52:57.174885+00:00"
+  },
+  {
+    "url": "https://cryptobriefing.com/spacex-and-tesla-end-merger-talks-over-valuation-disagreement/",
+    "title": "SpaceX and Tesla end merger talks over valuation disagreement - Crypto Briefing",
+    "published": "2026-12-11T09:27:30+00:00",
+    "sent_at": "2026-12-11T11:52:57.174885+00:00"
+  },
+  {
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6071845/texas-to-decide-on-spacex-land-purchase-request",
+    "title": "Texas to decide on SpaceX land purchase request - NPR",
+    "published": "2026-12-11T09:40:05+00:00",
+    "sent_at": "2026-12-11T11:52:57.174885+00:00"
+  },
+  {
+    "url": "https://www.benzinga.com/markets/tech/26/12/64065354/att-ceo-signals-openness-to-elon-musks-starlink-as-spacex-takes-aim-at-wireless-giants-says-he-wants-multiple-satellite-constellations-to-choose-from",
+    "title": "AT&T CEO Signals Openness to Elon Musk’s Starlink as SpaceX Takes Aim at Wireless Giants — Says He Wants - Benzinga",
+    "published": "2026-12-11T07:47:24+00:00",
+    "sent_at": "2026-12-11T11:52:57.174885+00:00"
   }
 ]

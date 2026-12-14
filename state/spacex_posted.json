@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/space/2026/11/starship-flight-15-powers-to-orbit-setting-up-a-possible-catch-on-saturday/",
-    "title": "Starship flight 15 powers to orbit—setting up a possible catch on Saturday",
-    "published": "2026-11-14T00:49:13+00:00",
-    "sent_at": "2026-11-14T02:49:47.123727+00:00"
-  },
-  {
-    "url": "https://kauainownews.com/2026/11/13/debris-from-spacex-launch-causes-all-us-west-coast-flights-to-be-grounded/",
-    "title": "‘Debris from SpaceX launch’ causes all US West Coast flights to be grounded - Kauai Now",
-    "published": "2026-11-14T00:56:59+00:00",
-    "sent_at": "2026-11-14T02:49:47.123727+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/tech-policy/2026/11/ukraine-says-spacex-starshield-is-restricted-again-spacex-claims-it-isnt/",
-    "title": "Ukraine says it can’t stop Russian strikes because Starshield is limited again",
-    "published": "2026-11-12T19:09:57+00:00",
-    "sent_at": "2026-11-14T02:49:47.123727+00:00"
-  },
-  {
-    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/",
-    "title": "Launch Preview: Starship, Vulcan, and Electron launches scheduled for busy week",
-    "published": "2026-11-09T22:37:05+00:00",
-    "sent_at": "2026-11-14T02:49:47.123727+00:00"
-  },
-  {
-    "url": "https://spaceflightnow.com/2026/11/13/ulas-vulcan-rocket-plans-return-to-flight-with-launch-of-40-leo-satellites-for-amazon/",
-    "title": "ULA delays to Saturday Vulcan rocket launch of 40 Leo satellites for Amazon",
-    "published": "2026-11-13T12:25:06+00:00",
-    "sent_at": "2026-11-14T02:49:47.123727+00:00"
-  },
-  {
     "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
     "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
     "published": "2026-11-15T00:40:59+00:00",
@@ -982,5 +952,35 @@
     "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
     "published": "2026-12-13T12:59:40+00:00",
     "sent_at": "2026-12-13T23:50:38.547582+00:00"
+  },
+  {
+    "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+    "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+    "published": "2026-12-14T03:15:41+00:00",
+    "sent_at": "2026-12-14T10:22:40.335711+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+    "published": "2026-12-11T13:34:23+00:00",
+    "sent_at": "2026-12-14T10:22:40.335711+00:00"
+  },
+  {
+    "url": "https://www.allaboutcircuits.com/news/nvidia-and-spacex-launch-space-computing-platform-for-orbital-data-centers/",
+    "title": "Nvidia and SpaceX Launch Space Computing Platform for Orbital Data Centers - All About Circuits",
+    "published": "2026-12-14T08:00:00+00:00",
+    "sent_at": "2026-12-14T10:22:40.335711+00:00"
+  },
+  {
+    "url": "https://www.bernama.com/en/news.php?id",
+    "title": "SpaceX Rocket Launches Could Cause Chaos At Airports Worldwide - Reports - Bernama",
+    "published": "2026-12-14T10:11:01+00:00",
+    "sent_at": "2026-12-14T10:22:40.335711+00:00"
+  },
+  {
+    "url": "https://adigitalboom.com/guides/who-owns-spacex/",
+    "title": "Who Owns SpaceX? Elon Musk's Stake and Voting Control - Digital Boom",
+    "published": "2026-12-14T08:25:21+00:00",
+    "sent_at": "2026-12-14T10:22:40.335711+00:00"
   }
 ]

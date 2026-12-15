@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/space/2026/11/with-starship-catch-spacex-still-shows-it-can-dazzle-the-world/",
-    "title": "SpaceX returned its Starship rocket on Saturday—but there's a catch",
-    "published": "2026-11-15T00:40:59+00:00",
-    "sent_at": "2026-11-15T01:57:24.789637+00:00"
-  },
-  {
-    "url": "https://spacelaunchnow.me/launch/starship-starlink-group-31-2-starship-flight-15/",
-    "title": "Starship | Starlink Group 31-2 (Starship Flight 15) — Launch Successful",
-    "published": "2026-11-13T22:47:36+00:00",
-    "sent_at": "2026-11-15T02:18:32.684021+00:00"
-  },
-  {
-    "url": "https://spacelaunchnow.me/launch/falcon-9-block-5-ussf-627/",
-    "title": "Falcon 9 Block 5 | USSF-627 — Launch Successful",
-    "published": "2026-11-12T04:36:30+00:00",
-    "sent_at": "2026-11-15T02:18:32.684021+00:00"
-  },
-  {
-    "url": "https://www.nasaspaceflight.com/2026/11/amazon-leo-lv-01/",
-    "title": "ULA’s Vulcan set to return to flight with first Amazon Leo payload",
-    "published": "2026-11-12T17:44:44+00:00",
-    "sent_at": "2026-11-15T02:18:32.684021+00:00"
-  },
-  {
-    "url": "https://www.nasaspaceflight.com/2026/11/nasas-moon-base-promise/",
-    "title": "NASA’s Moon Base plan gains a PROMISE",
-    "published": "2026-11-08T04:43:57+00:00",
-    "sent_at": "2026-11-15T02:18:32.684021+00:00"
-  },
-  {
     "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch/",
     "title": "Starship returns to Starbase and a successful tower catch",
     "published": "2026-11-13T19:15:11+00:00",
@@ -982,5 +952,17 @@
     "title": "Who Owns SpaceX? Elon Musk's Stake and Voting Control - Digital Boom",
     "published": "2026-12-14T08:25:21+00:00",
     "sent_at": "2026-12-14T10:22:40.335711+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+    "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+    "published": "2026-12-14T21:28:02+00:00",
+    "sent_at": "2026-12-15T11:31:20.328624+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
+    "title": "USSF-491 Mission - SpaceX",
+    "published": "2026-12-15T09:54:02+00:00",
+    "sent_at": "2026-12-15T11:31:20.328624+00:00"
   }
 ]

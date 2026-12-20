@@ -13,7 +13,7 @@
   "completed_alert_sent": false,
   "threshold_alert_sent": false,
   "atm3_alert_sent": false,
-  "last_run": "2026-12-20T11:00:26.144864+09:00",
+  "last_run": "2026-12-21T01:15:11.262836+09:00",
   "weekly_estimates": [
     {
       "date": "2026-10-05",
@@ -102,7 +102,15 @@
       "sold_usd_high": 1000000000,
       "price": 18.13,
       "basis": "1차 ATM 속도 적용 추정 (2차 판매량 공시 전)"
+    },
+    {
+      "date": "2026-12-21",
+      "sold_usd_low": 505000000,
+      "sold_usd_mid": 841666667,
+      "sold_usd_high": 1000000000,
+      "price": 21.89,
+      "basis": "1차 ATM 속도 적용 추정 (2차 판매량 공시 전)"
     }
   ],
-  "last_weekly_week": "2026-W51"
+  "last_weekly_week": "2026-W52"
 }

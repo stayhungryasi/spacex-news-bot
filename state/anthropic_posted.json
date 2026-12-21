@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-    "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-    "published": "2026-11-20T16:34:13+00:00",
-    "sent_at": "2026-11-20T21:46:26.477516+00:00"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnI5ZjRqcHhFQXkycDMySHZ1Tkl4V2RKdzNIcTlPdFhCMlJhZEkzX2RSZ0F0cjgteE9RX3JQejRRWHV6RnMtdXA3b3RKczRka0dxSEsyZU5SNFhUbTRZMU00NTVOdXE4RTI0OURfdE41aGIzc2N3ZnpsRFBxNkdsOUYzOGFnNEFGVkppNTVlTkR0OUstdU5jZWwyRUtOWGxVeEJBMWpiZ3FWRzVDdG8tUG1va3VWS2U0a3pWcg?oc=5",
     "title": "Anthropic retail traders face losses as shares dive 13% the day after debut - Reuters",
     "published": "2026-11-20T18:16:23+00:00",
@@ -988,5 +982,35 @@
     "title": "Judge temporarily blocks Pentagon's 'supply chain risk' designation for Anthropic - ABC News - Breaking News, Latest News and Videos",
     "published": "2026-12-20T11:34:27+00:00",
     "sent_at": "2026-12-20T14:21:53.875511+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVUzUnZ2aGtrdDBjZEpsbGsxb2tPT2pWTDVBZGNJcmM4VDgtUF8zbWV3V0RaQlA3UnBpSFZwUENQZ3gtaTZrZFFpNzFNZkNGYzZlcnFXOS1JbkNoQm5CNlZMWnRjVm9NOThwSjljOC1GQnZLeF9oVzAzb08xX2VVUlJZa1h3OHNWcXdTbWZQWW1OaDRveXRfaVUyMFpkOEVWOHlWbVptV1lmUUVhSUE?oc=5",
+    "title": "Anthropic, PBC(NasdaqGS: ANT) added to FTSE All-World Index - marketscreener.com",
+    "published": "2026-12-21T01:52:34+00:00",
+    "sent_at": "2026-12-21T02:14:26.102912+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnVVOWZaU2F3ZWJ1bnhoVHNUN24tNTh1bU8yeXJkdHZ5bk1tbjk1Z3NZT0w1WXZrcEpscHJVWjVOWHhOelY0a014TjVHakstSm5HTVdzaFh0eVROQ211d1B3MXBxU3B5WDZubUFUOVhsaDlVbVFHcmYzV2NhZzh3RW1YRktZMW5JaDBHZVRn?oc=5",
+    "title": "Anthropic to block LLM pretraining research on next Claude Opus, drawing charges of anti-competitive behavior - digitimes",
+    "published": "2026-12-21T01:45:00+00:00",
+    "sent_at": "2026-12-21T02:14:26.102912+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tWVZ3aE5WYU8zM3hMdWNhd2FaZFZBUXNOLVhwZTI4UG9ZeU1ORXZmTjZfZmE2Sy1uWTFrZ21aN19EeFFKSGRwWFFzNFg2OFRJNXFNRDcwVElfbW1SeXlPMldtRG0xQ3ZRSEFUUVZB?oc=5",
+    "title": "Anthropic co-founder Jack Clark says the singularity \"basically\" began in summer 2026 - Crypto Briefing",
+    "published": "2026-12-21T01:38:34+00:00",
+    "sent_at": "2026-12-21T02:14:26.102912+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQWVSMnR6WVZRMVd2dW95UzB1QklLWlpWM21YaHNFeGdJdm55TnBVZ0p2eFJhQWVFWVdTLU1qX2NzLXhRS1dqYjhyX09DT3ZXN2FuQkNUc1I4dFBBQm5sUXprQVdxWmNUTXNpU0JIYkpfODU2Z3NfMWdGOXQ0aUhKTmQzQVhwTmJER1d4S3NIUmR2V051QTNDYjZhbmZLZ2ttQks2eFVB?oc=5",
+    "title": "Crypto Morning Brief: Justin Sun Refiles Lawsuit Against WLFI, Anthropic Faces Boycott Wave - 深潮TechFlow",
+    "published": "2026-12-21T01:18:55+00:00",
+    "sent_at": "2026-12-21T02:14:26.102912+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSGtvS29TMEZ4QzdGaEVuYUlyMjc0YU5ZNmY2NEx0RS1OZ0lCcllFaC1pTnplS1BCY1Buak9jd1dNM0hkWm5VUUVGOTJBMVJ5TjJKTUJoNmxZLXM?oc=5",
+    "title": "Dolphin Daily | Anthropic Tops $2T, OpenAI's Loans Tighten: AI Duo Diverge? - Longbridge",
+    "published": "2026-12-21T01:18:45+00:00",
+    "sent_at": "2026-12-21T02:14:26.102912+00:00"
   }
 ]

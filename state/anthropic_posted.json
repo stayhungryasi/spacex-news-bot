@@ -1,35 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU96R3pxbVo0NDIzSUl5Szd6T0VkZzRUY1F3RE9NUnRPWU1tbnBRZkVPOWNDclpHX3hUTXo1QndXdENHb2Q1cFU2WnVwLWp0eG00dDFWcTBNR042Y3NFdUdtZGY4ODZUSnRTMFZGUnNFNFYyRGdvaHJCdVNra2k0T2NTeDZnbTdHcE83WQ?oc=5",
-    "title": "Anthropic Mathematician Claims to Solve Riemann Hypothesis With Help From Claude - The New York Times",
-    "published": "2026-11-21T16:52:00+00:00",
-    "sent_at": "2026-11-22T03:14:51.156050+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-    "published": "2026-11-20T20:59:08+00:00",
-    "sent_at": "2026-11-22T03:14:51.156050+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXVvVTBfMERnRGNhVjJLTnBsOXZWTnVEUk1CeXYxNFBhdkFQRlFMMnIxSkNEZmhwVW96amNFdlE3akZGWS1MNFRzeFBmdnFkRFdUV3JtYXRQa2p1TnNza0JaREtrQ0RtbThxV2lBdU9qOXVBZU5rcU5TZF8yUFE0UkU4VFRkcmJmSWNTdEVB?oc=5",
-    "title": "Seohak Ants Buy $163.8M in Anthropic Shares, One-Fifth of SpaceX's - 조선일보",
-    "published": "2026-11-22T03:03:48+00:00",
-    "sent_at": "2026-11-22T03:14:51.156050+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50ekFnLVFhdTZHVm1qOUxTY3VrY2NfZXl3Qklobl9Hb1VQN0JfZEpMdm1wY294WlpDNm9YR2NZMzVzUTJsTFMyYi0zbjZTbE9mbE03LTdyY0t2Vnlic2RkT25tQkpuQzk4NFdvQkUyanNWUWVxd3c?oc=5",
-    "title": "Anthropic Sheds approximately $109 Billion in Market Value Two Days After Nasdaq Debut; Nasdaq Wipes Out $4 Trillion - BigGo Finance",
-    "published": "2026-11-22T02:56:00+00:00",
-    "sent_at": "2026-11-22T03:14:51.156050+00:00"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13cFROSnVkUnBjaW5mdzFUN2NPZWJrWDZKQXpSLUM4R0tpTEFtX182MGNpVU41NkhRYUJ3UjhjTEEwWEVJeEgtT0MxSVhUajBIdTFDR1dpd3Fvbzk1RDd4akh0Z3ctU3k0OFhLNEdB?oc=5",
-    "title": "Who Is Leopold Aschenbrenner? His Fund’s $5 Billion Anthropic Stake - The Profile | Polina Pompliano",
-    "published": "2026-11-22T02:07:42+00:00",
-    "sent_at": "2026-11-22T03:14:51.156050+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
     "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
     "published": "2026-11-20T00:43:50+00:00",
@@ -988,5 +958,35 @@
     "title": "Updating Claude’s constitution",
     "published": "2026-12-21T00:00:00+00:00",
     "sent_at": "2026-12-21T22:57:57.016853+00:00"
+  },
+  {
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "published": "2026-12-21T00:00:00+00:00",
+    "sent_at": "2026-12-22T03:57:59.921038+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkVTOVh1S182ZGJUb3ZnbzNMTVZMNEZKQzA3QTQwcGxUUVRkbG92aWJrbmlPZDR6RWpEZmF3TmhHUFd3SU1TN0dlLU1TRjl0WTFZcjg5YWhzMWM0VVMtZWRKOVNLOUE4TEVmRmFBRW5la2NVZzhicmoyaXBvMXN2Z0NKV2VpVlhrZzJ5Q1hyYjhMZ1JwVUtDSFdiMmo5Y19rbnBjR2tEaEJob1Y2TEp3UUs0eTNmaGlaZTZjMEhWMA?oc=5",
+    "title": "Michael Burry Moves Closer to Shorting Anthropic: Report - Anthropic (NASDAQ:ANT) - Benzinga",
+    "published": "2026-12-22T03:25:36+00:00",
+    "sent_at": "2026-12-22T03:57:59.921038+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmduWUN0QjdtUG9WWmZmMHN0T3d5TlZaTnREcXFyT0h1dXNjbmZ6VEs2RGJ6dVhsek9paHk5TnpmakZfRDdPWmZVTWJ1dmZTNWNieXBQWFhlN09xblhWUHhNZ1BxdDFPalBSNXg0R2pGQVoza1MySHQ1ZEg5eVdmWFpqOUVTNlE1R2xoUDJQRW11ZHktOTQ0TGd5OEwxM3BrSWfSAacBQVVfeXFMTXVzRW8wOWowWlJBMFJsNThzVzFxUlY0cHN1MmdHcVI4UUNhMHZJSmJTNE1FbDJ4VTdWNXF0VTgwaEQzcFlRTTlQZmZ5ZEhtbEZiLXM1ZXBKX0dfZXZ1aEhpSjF6SWVPc1lEcHJoWGJvOG5CSUZ1NGMzaWtfc050MnFYRUlCekJXek1PSVAzZTRFRG9obVlXdnlkbXRYN3FvbkJHejJpcU0?oc=5",
+    "title": "Anthropic updates Claude ‘constitution’ to curb AI misuse - Al Jazeera",
+    "published": "2026-12-22T03:24:45+00:00",
+    "sent_at": "2026-12-22T03:57:59.921038+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEZYVUVpWU43MHprZFRiRjBYUHAxYXFLQThzem5jekhGaUpzcmdrVXltRkRLSmhQN0NkUGpjWVJDbzh4MUlpYTZOTUlPWGxUX1ZybW9BQktsUW5sZ25uOS1SaVhWcHFsSi04WFRKVXpTNUxrVk1iNzJCUkhaUVk1b3lHeHc0dlk2RDlfZHpudHFsSmQ2VlFRV0tSMnFjeUxuZXRQMGhB?oc=5",
+    "title": "Anthropic joins Nasdaq-100 after record $12.8B passive demand estimate - Dealroom",
+    "published": "2026-12-22T03:11:12+00:00",
+    "sent_at": "2026-12-22T03:57:59.921038+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWctTmJLbFVwdEpENV9oMmdnb0JrV0QzTW0xQ1RqeEZFaU9ERmF5SGt3aHo4QTRGdndCRWlmelZqQTNPSjhCN3B5aWktZDlaNWxsQmRwN0NCZkRyZE9sTlh5bW01YkNycG5penhBTWZyajhxQTBUMzdnZXdvVjFfSmphTk82VHZnNGg2Skl1U1J5Rk1mcVZxcHVTcTVaSWxaZjJTMkJZUjFOSXlEbTFIa1ZBbDYxbTQ?oc=5",
+    "title": "Nasdaq 100 and S&P500: Anthropic Falls 8% on First Day in Nasdaq-100 - FXEmpire",
+    "published": "2026-12-22T02:53:00+00:00",
+    "sent_at": "2026-12-22T03:57:59.921038+00:00"
   }
 ]

@@ -1,83 +1,5 @@
 [
   {
-    "url": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-    "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-    "published": "2026-11-20T22:16:51+00:00",
-    "sent_at": "2026-11-21T03:14:33.642175+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/11/spacex-lenders-dont-want-elon-musk-launching-their-collateral-into-space/",
-    "title": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
-    "published": "2026-11-20T14:15:21+00:00",
-    "sent_at": "2026-11-21T03:39:47.172119+00:00"
-  },
-  {
-    "url": "https://www.azfamily.com/2026/11/21/cochise-county-chair-reveals-what-spacex-promised-50-billion-data-center/",
-    "title": "Cochise County chair reveals what SpaceX promised for $50 billion data center - AZ Family",
-    "published": "2026-11-21T01:35:00+00:00",
-    "sent_at": "2026-11-21T03:39:47.172119+00:00"
-  },
-  {
-    "url": "https://www.acadiananewsfirst.com/2026/11/21/public-gets-chance-weigh-spacexs-massive-wharf-road-plans-vermilion-parish/",
-    "title": "Public gets chance to weigh in on SpaceX’s massive wharf, road plans in Vermilion Parish - KATC",
-    "published": "2026-11-21T02:52:00+00:00",
-    "sent_at": "2026-11-21T03:39:47.172119+00:00"
-  },
-  {
-    "url": "https://seekingalpha.com/article/4970749-spacex-is-far-better-than-i-thought-upgrade",
-    "title": "SpaceX Is Far Better Than I Thought - Seeking Alpha",
-    "published": "2026-11-21T02:47:17+00:00",
-    "sent_at": "2026-11-21T03:39:47.172119+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/",
-    "title": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
-    "published": "2026-11-20T13:35:45+00:00",
-    "sent_at": "2026-11-21T03:39:47.172119+00:00"
-  },
-  {
-    "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-    "title": "Following Ship 42’s catch, SpaceX looks to the future",
-    "published": "2026-11-20T19:49:06+00:00",
-    "sent_at": "2026-11-21T12:42:07.697349+00:00"
-  },
-  {
-    "url": "https://tech.yahoo.com/science/articles/elon-musk-says-starship-catch-213005351.html",
-    "title": "Elon Musk Says Starship Catch Clears Major Hurdle for SpaceX's Plan to Move AI Computing Into Orbit: 'Last Major Piece of the Puzzle' - Yahoo Tech",
-    "published": "2026-11-21T21:30:05+00:00",
-    "sent_at": "2026-11-22T02:16:29.025923+00:00"
-  },
-  {
-    "url": "https://www.tikr.com/blog/texas-county-balks-at-spacexs-24-billion-data-center-tax-break-spacex-says-computing-equipment-rapidly-depreciates",
-    "title": "Texas County Balks at SpaceX’s $24 Billion Data Center Tax Break. SpaceX Says Computing Equipment “Rapidly Depreciates” - TIKR.com",
-    "published": "2026-11-21T20:37:30+00:00",
-    "sent_at": "2026-11-22T02:46:07.734844+00:00"
-  },
-  {
-    "url": "https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/",
-    "title": "NASA’s new Moon plan is taking shape, but some big questions remain",
-    "published": "2026-11-20T20:26:33+00:00",
-    "sent_at": "2026-11-22T02:46:07.734844+00:00"
-  },
-  {
-    "url": "https://spaceflightnow.com/2026/11/18/vulcan-failure-investigation-focuses-on-inadequate-fuel-supply-to-booster-engines/",
-    "title": "Vulcan failure investigation focuses on ‘inadequate fuel supply’ to booster engines",
-    "published": "2026-11-18T21:11:37+00:00",
-    "sent_at": "2026-11-22T02:46:07.734844+00:00"
-  },
-  {
-    "url": "https://www.nytimes.com/2026/11/16/business/elon-musk-tesla-spacex-conglomerate.html",
-    "title": "Elon Musk Dreams of a Larger Empire in Move Toward Technological Supremacy - The New York Times",
-    "published": "2026-11-21T22:38:47+00:00",
-    "sent_at": "2026-11-22T02:46:07.734844+00:00"
-  },
-  {
-    "url": "https://seekingalpha.com/article/4970886-filtronic-record-spacex-orders-justify-an-upgrade-but-not-a-buy",
-    "title": "Filtronic: Record SpaceX Orders Justify An Upgrade, But Not A Buy - Seeking Alpha",
-    "published": "2026-11-22T01:19:02+00:00",
-    "sent_at": "2026-11-22T02:46:07.734844+00:00"
-  },
-  {
     "url": "https://www.techtimes.com/articles/331265/20261122/spacex-breaks-launch-pad-turnaround-record-32-hour-vandenberg-relaunch-nrol-136-spy-mission.htm",
     "title": "SpaceX Breaks Launch Pad Turnaround Record With 32-Hour Vandenberg Relaunch for NROL-136 Spy Mission - Tech Times",
     "published": "2026-11-23T01:08:46+00:00",
@@ -1060,5 +982,35 @@
     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
     "published": "2026-12-14T22:58:33+00:00",
     "sent_at": "2026-12-21T01:44:27.457722+00:00"
+  },
+  {
+    "url": "https://cbsaustin.com/news/local/spacex-pushes-to-end-42-billion-broadband-program-as-texas-weighs-starlink-deal",
+    "title": "SpaceX pushes to end $42 billion broadband program as Texas weighs Starlink deal - KEYE",
+    "published": "2026-12-22T01:21:09+00:00",
+    "sent_at": "2026-12-22T03:38:54.630501+00:00"
+  },
+  {
+    "url": "https://www.reuters.com/business/finance/musk-spacex-begin-distributing-shares-millions-children-us-2026-12-21/",
+    "title": "Musk, SpaceX begin distributing shares to millions of children in US - Reuters",
+    "published": "2026-12-22T03:34:31+00:00",
+    "sent_at": "2026-12-22T03:38:54.630501+00:00"
+  },
+  {
+    "url": "https://shattered.io/tesla-spacex-split-two-hardware-stacks-starship-optimus-ai-chips-dec-22/",
+    "title": "Tesla SpaceX Merger Ends: 2 Hardware Stacks Apart - shattered.io",
+    "published": "2026-12-22T03:01:28+00:00",
+    "sent_at": "2026-12-22T03:38:54.630501+00:00"
+  },
+  {
+    "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+    "published": "2026-12-21T19:11:18+00:00",
+    "sent_at": "2026-12-22T03:38:54.630501+00:00"
+  },
+  {
+    "url": "https://www.benzinga.com/markets/equities/26/12/64363914/spacex-vistra-ast-spacemobile-viking-therapeutics-and-roblox-why-these-5-stocks-are-on-investors-radar-today",
+    "title": "SPCX, VST, ASTS, VKTX, RBLX: 5 Trending Stocks Today - SpaceX (NASDAQ:SPCX) - Benzinga",
+    "published": "2026-12-22T01:06:19+00:00",
+    "sent_at": "2026-12-22T03:38:54.630501+00:00"
   }
 ]

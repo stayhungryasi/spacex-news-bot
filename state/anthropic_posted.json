@@ -1,11 +1,5 @@
 [
   {
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-    "title": "Anthropic seemed poised to end privacy — then its research dropped",
-    "published": "2026-12-01T21:07:43+00:00",
-    "sent_at": "2026-12-02T05:41:20.038105+00:00"
-  },
-  {
     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
     "title": "AWS is making Anthropic Claude available on-premises for the first time",
     "published": "2026-12-02T14:00:00+00:00",
@@ -1090,5 +1084,11 @@
     "title": "Anthropic to audit data practices, vendor ties after privacy incidents By Reuters - Investing.com",
     "published": "2027-01-01T03:24:30+00:00",
     "sent_at": "2027-01-01T03:51:27.063063+00:00"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1QxMEJjVVpFOHRFQTRCbHNYUDlENzVzWC1fRlBNS1dEY1d2a2xUMEhzaWJvV3l6b0pmcGo4RVVQY2dLNllxbDB5ZDVKRklXemM3cURxR3haNUpBMU5ENmp1LURURE1HQlh0X3UwZkJjMmNOT0VaZDVNaldOQ0EyRU1WaEhtMzVkZUMtMkswZFhxWmZZNXJkdXlaNlg?oc=5",
+    "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm - Business Insider",
+    "published": "2027-01-01T04:53:00+00:00",
+    "sent_at": "2027-01-01T12:37:58.212302+00:00"
   }
 ]
